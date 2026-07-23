@@ -1,0 +1,566 @@
+body{
+    margin:0;
+    padding:0;    
+}
+
+#header-app{
+    width:97%; 
+    height:auto;
+    margin: auto;
+    display: flex;
+    flex-wrap: nowrap;
+    border-bottom: solid 2px gray;
+    padding: 20px;
+    top: 0;
+    position: sticky;
+    z-index: 5;
+    background-color:white; 
+   }
+.logo{
+    width: 80%;
+    margin-left: 5%;
+    font-size:50px;
+    font-family:monospace;
+} 
+
+.account{
+    width: 20%;
+    height:auto;
+    margin: auto;
+    padding:10px;
+    
+}
+button{
+    font-size: 20px;
+    background-color:rgb(235, 204, 105);
+    color:white;
+    border: none;
+    border-radius:5%;
+} 
+
+ #navbar-app {
+   width: 99%;
+   height: auto;
+   margin: auto;
+   background-color:rgb(55, 55, 114);  
+   color: aliceblue;  
+   top: 0; 
+
+}
+
+#navbar-app ul{
+   top: 0;
+   margin: auto;  
+   margin-left: 15%;
+ 
+}
+#navbar-app ul li {
+display: inline-block;    
+padding: 20px 25px;
+}
+
+#navbar-app a {
+color: white;
+text-decoration: none;
+list-style-type: none;
+font-size: 20px;    
+}
+
+#slider{
+width:80%;
+height:255px;
+margin-left:120px;
+background:url('https://static.vecteezy.com/system/resources/thumbnails/052/904/725/small/elegant-beige-luxury-background-design-with-gold-lines-abstract-wave-background-vector.jpg')no-repeat;
+background-size: cover;
+border-radius: 20px;
+position: relative;
+margin-top: 2%;
+border: solid 8px black; 
+} 
+.slider-text 
+{
+width: 60%;
+height: auto;
+margin: auto;
+margin-left:20%;
+margin-top: 5%;  
+position: absolute;  
+}
+#content-app
+{
+width: 80%;
+height: auto;
+margin: auto;
+margin-top: 2%;    
+background-color: rgb(139, 192, 47);
+ 
+}
+.perent
+{
+width: 100%;
+height: auto;
+display:flex;
+flex-wrap: wrap; 
+margin:6%;
+}
+.child1
+{
+ width: 20%;
+ height: auto;
+ border-radius: 20px;
+ margin: 5px;
+ margin-top: 3%;
+ border:2px solid rgb(235, 204, 105); 
+    
+
+}
+.child2
+{
+ width: 20%;
+ height: auto;
+ border-radius: 20px;
+ margin: 5px;
+ margin-top: 3%;
+ border:2px solid rgb(235, 204, 105);
+}
+.child3
+{
+ width: 20%;
+ height: auto;
+ border-radius: 20px;
+ margin: 5px;
+ margin-top: 3%;
+ border:2px solid rgb(235, 204, 105)
+}
+.child4
+{
+ width: 20%;
+ height: auto;
+ border-radius: 20px;
+ margin: 5px;
+ margin-top: 3%;
+ border:2px solid rgb(235, 204, 105);
+}
+img{
+    display: block;
+    margin: 0 auto;
+}
+
+#footer-app
+{
+width: 100%;
+height: auto;
+display: flex;
+flex-wrap: wrap;    
+background-color: rgb(64, 64, 110);
+margin-top: 5%;
+}
+.footer-txt
+{
+width: 28%;
+height: auto;
+padding: 25px;    
+color: white;
+}
+.footer-txt ul li 
+{
+font-display: block;    
+text-decoration: none;
+list-style-type: none;
+
+}
+.footer-txt a 
+{
+text-decoration: none;
+list-style-type: none;
+color: white;    
+}
+.footer-txt1{
+    color: aliceblue;
+    margin: auto;
+}
+/* mobile breakpoints media query */
+@media only screen and (min-width:320px) and (max-width:480px){
+    body{
+        margin:0;
+        padding:0;    
+    }
+    
+    #header-app{
+        width:97%; 
+        height:auto;
+        margin: auto;
+        display: flex;
+        flex-wrap: nowrap;
+        border-bottom: solid 2px gray;
+        padding: 20px;
+        top: 0;
+        position: sticky;
+        z-index: 5;
+        background-color:white; 
+       }
+    .logo{
+        width: 50%;
+        margin-left: 5%;
+        font-size:30px;
+        font-family:monospace;
+    
+    } 
+    
+    .account{
+        width: 20%;
+        height:auto;
+        margin: auto;
+        padding:10px;
+        margin-top: 5px;
+        
+    }
+    button{
+        font-size: 20px;
+        background-color:rgb(235, 204, 105);
+        color:white;
+        border: none;
+        border-radius:5%;
+    } 
+    
+     #navbar-app {
+       width: 99%;
+       height: auto;
+       margin: auto;
+       background-color:rgb(55, 55, 114);  
+       color: aliceblue;  
+       top: 0; 
+    
+    }
+    
+    #navbar-app ul{
+       top: 0;
+       margin: auto;  
+
+     
+    }
+    #navbar-app ul li {
+    display: inline-block;    
+    padding: 0px 5px;
+    }
+    
+    #navbar-app a {
+    color: white;
+    text-decoration: none;
+    list-style-type: none;
+    font-size: 20px;    
+    }
+    
+    #slider{
+    width:80%;
+    height:350px;
+    margin-left:30px;
+    background:url('https://static.vecteezy.com/system/resources/thumbnails/052/904/725/small/elegant-beige-luxury-background-design-with-gold-lines-abstract-wave-background-vector.jpg')no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    position: relative;
+    margin-top: 2%;
+    border: solid 8px black; 
+    } 
+    .slider-text 
+    {
+    width: 60%;
+    height: auto;
+    margin: auto;
+    margin-left:10%;
+    margin-top: 5%;  
+    position: absolute;  
+    }
+    #content-app
+    {
+    width: 80%;
+    height: auto;
+    margin: auto;
+    margin-top: 2%;    
+    background-color: rgb(139, 192, 47);
+     
+    }
+    .perent
+    {
+    width: 100%;
+    height: auto;
+    display:flex;
+    flex-direction: column;
+    }
+    .child1
+    {
+     width: 60%;
+     height: auto;
+     border-radius: 20px;
+     margin: 5px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105); 
+     margin-left:40px;
+        
+    
+    }
+    .child2
+    {
+     width: 60%;
+     height: auto;
+     border-radius: 20px;
+     margin: 5px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105);
+     margin-left:40px;
+    }
+    .child3
+    {
+     width: 60%;
+     height: auto;
+     border-radius: 20px;
+     margin: 5px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105);
+     margin-left:40px;
+    }
+    .child4
+    {
+     width: 60%;
+     height: auto;
+     border-radius: 20px;
+     margin: 5px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105);
+     margin-left:40px;
+    }
+    img{
+        display: block;
+        margin: 0 auto;
+    }
+    
+    #footer-app
+    {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;    
+    background-color: rgb(64, 64, 110);
+    margin-top: 5%;
+    }
+    .footer-txt
+    {
+    width: 100%;
+    height: auto;
+    color: white;
+    }
+    .footer-txt ul li 
+    {
+    font-display: block;    
+    text-decoration: none;
+    list-style-type: none;
+    
+    }
+    .footer-txt a 
+    {
+    text-decoration: none;
+    list-style-type: none;
+    color: white;    
+    }
+    .footer-txt1{
+        color: aliceblue;
+        margin: auto;
+    }
+
+}
+/* tablet breakpoints media query */
+@media only screen and (min-width:481px) and (max-width:768px){
+    body{
+        margin:0;
+        padding:0;    
+    }
+    
+    #header-app{
+        width:97%; 
+        height:auto;
+        margin: auto;
+        display: flex;
+        flex-wrap: nowrap;
+        border-bottom: solid 2px gray;
+        padding: 20px;
+        top: 0;
+        position: sticky;
+        z-index: 5;
+        background-color:white; 
+       }
+    .logo{
+        width: 50%;
+        margin-left: 5%;
+        font-size:30px;
+        font-family:monospace;
+    
+    } 
+    
+    .account{
+        width: 20%;
+        height:auto;
+        margin: auto;
+        padding:10px;
+        margin-top: 5px;
+        
+    }
+    button{
+        font-size: 20px;
+        background-color:rgb(235, 204, 105);
+        color:white;
+        border: none;
+        border-radius:5%;
+    } 
+    
+     #navbar-app {
+       width: 99%;
+       height: auto;
+       margin: auto;
+       background-color:rgb(55, 55, 114);  
+       color: aliceblue;  
+       top: 0; 
+    
+    }
+    
+    #navbar-app ul{
+       top: 0;
+       margin: auto;  
+
+     
+    }
+    #navbar-app ul li {
+    display: inline-block;    
+    padding: 0px 5px;
+    }
+    
+    #navbar-app a {
+    color: white;
+    text-decoration: none;
+    list-style-type: none;
+    font-size: 20px;    
+    }
+    
+    #slider{
+    width:80%;
+    height:350px;
+    margin-left:30px;
+    background:url('https://static.vecteezy.com/system/resources/thumbnails/052/904/725/small/elegant-beige-luxury-background-design-with-gold-lines-abstract-wave-background-vector.jpg')no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    position: relative;
+    margin-top: 2%;
+    border: solid 8px black; 
+    } 
+    .slider-text 
+    {
+    width: 60%;
+    height: auto;
+    margin: auto;
+    margin-left:20%;
+    margin-top: 5%;  
+    position: absolute;  
+    }
+    #content-app
+    {
+    width: 80%;
+    height: auto;
+    margin: auto;
+    margin-top: 2%;    
+    background-color: rgb(139, 192, 47);
+     
+    }
+    .perent
+    {
+    width: 100%;
+    height: auto;
+    display:grid    ;
+    grid-template-columns: auto auto;
+    }
+    .child1
+    {
+     width: 80%;
+     height: auto;
+     border-radius: 20px;
+     margin: 3px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105); 
+     margin-left:5px;
+        
+    
+    }
+    .child2
+    {
+     width: 80%;
+     height: auto;
+     border-radius: 20px;
+     margin: 3px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105);
+     margin-left:5px;
+    }
+    .child3
+    {
+     width: 80%;
+     height: auto;
+     border-radius: 20px;
+     margin: 3px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105);
+     margin-left:5px;
+    }
+    .child4
+    {
+     width: 80%;
+     height: auto;
+     border-radius: 20px;
+     margin: 3px;
+     margin-top: 3%;
+     border:2px solid rgb(235, 204, 105);
+     margin-left:5px;
+    }
+    img{
+        display: block;
+        margin: 0 auto;
+    }
+    
+    #footer-app
+    {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;    
+    background-color: rgb(64, 64, 110);
+    margin-top: 5%;
+    }
+    .footer-txt
+    {
+    width: 100%;
+    height: auto;
+    color: white;
+    }
+    .footer-txt ul li 
+    {
+    font-display: block;    
+    text-decoration: none;
+    list-style-type: none;
+    
+    }
+    .footer-txt a 
+    {
+    text-decoration: none;
+    list-style-type: none;
+    color: white;    
+    }
+    .footer-txt1{
+        color: aliceblue;
+        margin: auto;
+    }
+
+}
+
+
+
+
+
+
+
